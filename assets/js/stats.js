@@ -27,8 +27,8 @@
 			return (d > 0 ? 'napredak od ' : 'pad od ') + Math.abs(d) + ' mjesta u odnosu na ' + date;
 		},
 		moveNew: 'novo',
-		moveLegend: function (date, rebuilt) {
-			return '▲ napredak · ▼ pad · – bez promjene, u usporedbi s poretkom na dan ' + date +
+		moveLegend: function (now, date, rebuilt) {
+			return 'Poredak na dan ' + now + '. ▲ napredak · ▼ pad · – bez promjene, u usporedbi s poretkom na dan ' + date +
 				(rebuilt ? ' (rekonstruiranim iz MPEC cirkulara objavljenih nakon toga)' : '') + '.';
 		},
 		kpiMpecs: 'MPEC-ovi u kojima sam naveden',
@@ -68,8 +68,8 @@
 			return (d > 0 ? 'up ' : 'down ') + n + (n === 1 ? ' place' : ' places') + ' since ' + date;
 		},
 		moveNew: 'new',
-		moveLegend: function (date, rebuilt) {
-			return '▲ moved up · ▼ moved down · – no change, compared with the ranking on ' + date +
+		moveLegend: function (now, date, rebuilt) {
+			return 'Ranking of ' + now + '. ▲ moved up · ▼ moved down · – no change, compared with the ranking on ' + date +
 				(rebuilt ? ' (rebuilt from the MPECs published since)' : '') + '.';
 		},
 		kpiMpecs: 'MPECs crediting me',
@@ -289,7 +289,7 @@
 		}
 		function fill(list) {
 			shown = list;
-			if (comp) document.getElementById('rank-legend').textContent = T.moveLegend(comp.date, comp.reconstructed);
+			if (comp) document.getElementById('rank-legend').textContent = T.moveLegend(String(rank.generated).slice(0, 10), comp.date, comp.reconstructed);
 			tbody.replaceChildren();
 			list.forEach(function (r) {
 				var tr = el('tr', r.name === rank.name ? { class: 'is-me' } : null);

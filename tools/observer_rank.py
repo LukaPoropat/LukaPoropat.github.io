@@ -12,9 +12,9 @@ name them as observer or measurer. This script:
   2. reads MPEC Watch (https://sbnmpc.astro.umd.edu/mpecwatch/, Q. Ye & T. Hibbitts) for the
      observatory's placings, and the tail of each sufficiently active station page (HTTP Range)
      for the stations each ranked person observes from,
-  3. writes data/rank.json for the website, and keeps a weekly snapshot of the top of the observer
+  3. writes data/rank.json for the website, and keeps a daily snapshot of the top of the observer
      ranking in data/rank_history.json, so the page can show who moved up or down over the last
-     month and the last three months (compared with the newest snapshot at least 4 / 12 weeks old).
+     month and the last three months (compared with the newest snapshot at least 30 / 91 days old).
 
 Runs daily. Everything it reads is cached: the people table and MPEC Watch's lists for 12 hours, the
 ~400 station pages behind the "main stations" column for 6 days, so those are read about once a week.
@@ -43,7 +43,7 @@ NOT_PEOPLE = re.compile(r"\b(unknown|collaboration|team|survey|project|staff|obs
 TOP = 200            # observers listed in the world table
 SNAPSHOT_KEEP = 400  # observers kept in each snapshot (enough to rank the top 200 months ago)
 FRESH = 12 * 3600    # the people table and MPEC Watch's lists are re-read on every daily run (start times drift by hours)
-PERIODS = (("month", 28), ("quarter", 84))  # compare with the newest snapshot at least this many days old
+PERIODS = (("month", 30), ("quarter", 91))  # compare with the newest snapshot at least this many days old
 
 
 def fetch(url, byte_range=None, retries=4):
@@ -334,9 +334,7 @@ def main():
             result[label]["compare"] = [{"period": period, "date": bases[period],
                                          "reconstructed": bool(history[bases[period]].get("reconstructed"))}
                                         for period, _ in PERIODS if period in bases]
-        # one snapshot a week (a later run on the same day replaces that day's), so daily runs don't bloat the file
-        recent = [d for d in history if d > (today - dt.timedelta(days=7)).isoformat()]
-        if role == "obs" and (not recent or recent == [today.isoformat()]):
+        if role == "obs":  # today's snapshot (a later run on the same day replaces it)
             history[today.isoformat()] = {"counts": snapshot_counts(dict(ordered))}
     result["station"] = {"code": args.station,
                          "name": next((s["Observatory"] for s in stations if s["Code"] == args.station), ""),
@@ -356,7 +354,14 @@ def main():
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(result, f, indent=1, ensure_ascii=False)
-    keep_from = (today - dt.timedelta(days=200)).isoformat()  # about half a year of weekly snapshots
+    # every day for the last 100 days, so "1 month" and "3 months" compare with exactly that day; older ones
+    # thinned to one a week, kept for about half a year
+    keep_from, daily_from, weeks = (today - dt.timedelta(days=200)).isoformat(), (today - dt.timedelta(days=100)).isoformat(), set()
+    for d in sorted(history):
+        week = dt.date.fromisoformat(d).isocalendar()[:2]
+        if d < keep_from or (d < daily_from and week in weeks):
+            del history[d]
+        weeks.add(week)
     with open(history_path, "w", encoding="utf-8") as f:
         json.dump({d: v for d, v in sorted(history.items()) if d >= keep_from}, f, ensure_ascii=False,
                   separators=(",", ":"))
