@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T01:28:12Z",
+ "generated": "2026-12-16T16:12:49Z",
  "source": "Jost Jahn's MPEC statistics (mpec.jostjahn.de) for the personal rank; MPEC Watch (sbnmpc.astro.umd.edu/mpecwatch) for observatory placings and stations",
  "name": "L. Poropat",
  "stations_scanned": 394,
  "min_station_mpecs": 150,
  "observer": {
   "rank": 101,
-  "of": 8562,
+  "of": 8567,
   "count": 1287,
   "percentile": 98.83,
   "stations": [
@@ -18,7 +18,7 @@
    {
     "rank": 1,
     "name": "A. Schultz",
-    "count": 22388,
+    "count": 22395,
     "stations": [
      "F51",
      "F52"
@@ -31,7 +31,7 @@
    {
     "rank": 2,
     "name": "R. Holmes",
-    "count": 18806,
+    "count": 18813,
     "stations": [
      "H21",
      "807",
@@ -45,7 +45,7 @@
    {
     "rank": 3,
     "name": "T. Lowe",
-    "count": 18042,
+    "count": 18049,
     "stations": [
      "F51",
      "F52"
@@ -71,7 +71,7 @@
    {
     "rank": 5,
     "name": "I. Smith",
-    "count": 11085,
+    "count": 11092,
     "stations": [
      "F51",
      "F52",
@@ -98,7 +98,7 @@
    {
     "rank": 7,
     "name": "W. H. Ryan",
-    "count": 8010,
+    "count": 8026,
     "stations": [
      "H01",
      "807",
@@ -126,7 +126,7 @@
    {
     "rank": 9,
     "name": "T. Linder",
-    "count": 7850,
+    "count": 7855,
     "stations": [
      "807",
      "H21",
@@ -140,7 +140,7 @@
    {
     "rank": 10,
     "name": "P. Birtwhistle",
-    "count": 7631,
+    "count": 7632,
     "stations": [
      "J95",
      "F65",
@@ -154,7 +154,7 @@
    {
     "rank": 11,
     "name": "G. J. Leonard",
-    "count": 6976,
+    "count": 6982,
     "stations": [
      "G96",
      "I52",
@@ -196,7 +196,7 @@
    {
     "rank": 14,
     "name": "E. V. Ryan",
-    "count": 6560,
+    "count": 6576,
     "stations": [
      "H01",
      "H01"
@@ -222,7 +222,7 @@
    {
     "rank": 16,
     "name": "G. Hug",
-    "count": 6365,
+    "count": 6374,
     "stations": [
      "H36",
      "734"
@@ -235,7 +235,7 @@
    {
     "rank": 17,
     "name": "L. Buzzi",
-    "count": 6226,
+    "count": 6232,
     "stations": [
      "204",
      "M21",
@@ -276,7 +276,7 @@
    {
     "rank": 20,
     "name": "F. Losse",
-    "count": 4956,
+    "count": 4957,
     "stations": [
      "I93",
      "958"
@@ -302,6 +302,20 @@
    },
    {
     "rank": 22,
+    "name": "D. Rankin",
+    "count": 4346,
+    "stations": [
+     "I52",
+     "G96",
+     "V06"
+    ],
+    "prev": {
+     "month": 23,
+     "quarter": 23
+    }
+   },
+   {
+    "rank": 23,
     "name": "N. Primak",
     "count": 4330,
     "stations": [
@@ -314,23 +328,9 @@
     }
    },
    {
-    "rank": 23,
-    "name": "D. Rankin",
-    "count": 4322,
-    "stations": [
-     "I52",
-     "G96",
-     "V06"
-    ],
-    "prev": {
-     "month": 23,
-     "quarter": 23
-    }
-   },
-   {
     "rank": 24,
     "name": "D. C. Fuls",
-    "count": 4178,
+    "count": 4188,
     "stations": [
      "I52",
      "G96",
@@ -356,7 +356,7 @@
    {
     "rank": 26,
     "name": "P. Bacci",
-    "count": 3988,
+    "count": 3996,
     "stations": [
      "104",
      "B33",
@@ -409,7 +409,7 @@
    {
     "rank": 30,
     "name": "E. Pettarin",
-    "count": 3807,
+    "count": 3814,
     "stations": [
      "595",
      "L01"
@@ -474,7 +474,7 @@
    {
     "rank": 35,
     "name": "K. W. Wierzchos",
-    "count": 3497,
+    "count": 3499,
     "stations": [
      "I52",
      "G96",
@@ -526,7 +526,7 @@
    {
     "rank": 39,
     "name": "M. Maestripieri",
-    "count": 3249,
+    "count": 3257,
     "stations": [
      "104"
     ],
@@ -551,7 +551,7 @@
    {
     "rank": 41,
     "name": "P. Dupouy",
-    "count": 3155,
+    "count": 3158,
     "stations": [
      "958"
     ],
@@ -575,7 +575,7 @@
    {
     "rank": 43,
     "name": "R. Wainscoat",
-    "count": 2838,
+    "count": 2841,
     "stations": [
      "568",
      "T14"
@@ -627,7 +627,7 @@
    {
     "rank": 47,
     "name": "J. Tonry",
-    "count": 2641,
+    "count": 2648,
     "stations": [
      "T08",
      "T05",
@@ -641,7 +641,7 @@
    {
     "rank": 47,
     "name": "L. Denneau",
-    "count": 2641,
+    "count": 2648,
     "stations": [
      "T08",
      "T05",
@@ -655,7 +655,7 @@
    {
     "rank": 49,
     "name": "H. Weiland",
-    "count": 2612,
+    "count": 2618,
     "stations": [
      "T08",
      "T05",
@@ -682,7 +682,7 @@
    {
     "rank": 51,
     "name": "G. Galli",
-    "count": 2454,
+    "count": 2457,
     "stations": [
      "203",
      "M21",
@@ -708,7 +708,7 @@
    {
     "rank": 53,
     "name": "M. Micheli",
-    "count": 2414,
+    "count": 2417,
     "stations": [
      "Z84",
      "J04",
@@ -816,7 +816,7 @@
    {
     "rank": 61,
     "name": "J. K. Hogan",
-    "count": 2125,
+    "count": 2126,
     "stations": [
      "G96",
      "I52",
@@ -855,7 +855,7 @@
    {
     "rank": 64,
     "name": "K. Sárneczky",
-    "count": 2016,
+    "count": 2017,
     "stations": [
      "K88",
      "461",
@@ -946,7 +946,7 @@
    {
     "rank": 71,
     "name": "H. Sato",
-    "count": 1774,
+    "count": 1775,
     "stations": [
      "H06",
      "Q62",
@@ -959,8 +959,22 @@
    },
    {
     "rank": 72,
+    "name": "L. Hudin",
+    "count": 1731,
+    "stations": [
+     "L04",
+     "L04",
+     "950"
+    ],
+    "prev": {
+     "month": 77,
+     "quarter": 83
+    }
+   },
+   {
+    "rank": 72,
     "name": "V. F. Carvajal",
-    "count": 1729,
+    "count": 1731,
     "stations": [
      "I52",
      "G96",
@@ -972,7 +986,7 @@
     }
    },
    {
-    "rank": 73,
+    "rank": 74,
     "name": "R. J. Wainscoat",
     "count": 1726,
     "stations": [
@@ -981,20 +995,6 @@
     "prev": {
      "month": 72,
      "quarter": 71
-    }
-   },
-   {
-    "rank": 74,
-    "name": "L. Hudin",
-    "count": 1716,
-    "stations": [
-     "L04",
-     "L04",
-     "950"
-    ],
-    "prev": {
-     "month": 77,
-     "quarter": 83
     }
    },
    {
@@ -1093,7 +1093,7 @@
    {
     "rank": 82,
     "name": "L. Hutton",
-    "count": 1530,
+    "count": 1535,
     "stations": [
      "807"
     ],
@@ -1118,7 +1118,7 @@
    {
     "rank": 84,
     "name": "E. Prosperi",
-    "count": 1517,
+    "count": 1518,
     "stations": [
      "160",
      "A71",
@@ -1201,7 +1201,7 @@
    {
     "rank": 90,
     "name": "M. Jaeger",
-    "count": 1434,
+    "count": 1435,
     "stations": [
      "160",
      "A71",
@@ -1229,7 +1229,7 @@
    {
     "rank": 92,
     "name": "L. Wells",
-    "count": 1414,
+    "count": 1416,
     "stations": [
      "568",
      "T14"
@@ -1310,7 +1310,7 @@
    {
     "rank": 98,
     "name": "A. F. Tubbiolo",
-    "count": 1325,
+    "count": 1326,
     "stations": [
      "291",
      "691",
@@ -1365,7 +1365,7 @@
    {
     "rank": 102,
     "name": "M. Tombelli",
-    "count": 1268,
+    "count": 1270,
     "stations": [
      "K83",
      "104",
@@ -1379,7 +1379,7 @@
    {
     "rank": 103,
     "name": "L. Conversi",
-    "count": 1263,
+    "count": 1266,
     "stations": [
      "Z84",
      "J04",
@@ -1405,7 +1405,7 @@
    {
     "rank": 105,
     "name": "D. Cromer",
-    "count": 1240,
+    "count": 1246,
     "stations": [
      "734"
     ],
@@ -1416,6 +1416,20 @@
    },
    {
     "rank": 106,
+    "name": "H. Flewelling",
+    "count": 1228,
+    "stations": [
+     "T08",
+     "T14",
+     "T05"
+    ],
+    "prev": {
+     "month": 105,
+     "quarter": 106
+    }
+   },
+   {
+    "rank": 107,
     "name": "M. T. Read",
     "count": 1227,
     "stations": [
@@ -1425,20 +1439,6 @@
     "prev": {
      "month": 105,
      "quarter": 103
-    }
-   },
-   {
-    "rank": 107,
-    "name": "H. Flewelling",
-    "count": 1225,
-    "stations": [
-     "T08",
-     "T14",
-     "T05"
-    ],
-    "prev": {
-     "month": 105,
-     "quarter": 106
     }
    },
    {
@@ -1471,7 +1471,7 @@
    {
     "rank": 110,
     "name": "D. Goodin",
-    "count": 1202,
+    "count": 1208,
     "stations": [
      "734"
     ],
@@ -1537,7 +1537,7 @@
    {
     "rank": 115,
     "name": "F. Ocaña",
-    "count": 1158,
+    "count": 1161,
     "stations": [
      "Z84",
      "J04",
@@ -1605,7 +1605,7 @@
    {
     "rank": 120,
     "name": "A. Testa",
-    "count": 1086,
+    "count": 1087,
     "stations": [
      "587",
      "204"
@@ -1618,7 +1618,7 @@
    {
     "rank": 121,
     "name": "R. Bacci",
-    "count": 1076,
+    "count": 1077,
     "stations": [
      "K63",
      "104",
@@ -1660,7 +1660,7 @@
    {
     "rank": 124,
     "name": "R. Valentine",
-    "count": 1024,
+    "count": 1030,
     "stations": [
      "734"
     ],
@@ -1686,7 +1686,7 @@
    {
     "rank": 126,
     "name": "B. Haeusler",
-    "count": 1005,
+    "count": 1007,
     "stations": [
      "K87",
      "U52",
@@ -1714,7 +1714,7 @@
    {
     "rank": 128,
     "name": "A. Hidas",
-    "count": 976,
+    "count": 977,
     "stations": [
      "E23"
     ],
@@ -1740,7 +1740,7 @@
    {
     "rank": 130,
     "name": "R. Kresken",
-    "count": 961,
+    "count": 964,
     "stations": [
      "Z84",
      "J04",
@@ -1768,7 +1768,7 @@
    {
     "rank": 132,
     "name": "F. Kugel",
-    "count": 952,
+    "count": 953,
     "stations": [
      "A77",
      "J43",
@@ -1822,7 +1822,7 @@
    {
     "rank": 136,
     "name": "W. Hasubick",
-    "count": 920,
+    "count": 921,
     "stations": [
      "215"
     ],
@@ -1861,7 +1861,7 @@
    {
     "rank": 139,
     "name": "A. Maury",
-    "count": 906,
+    "count": 907,
     "stations": [
      "W94",
      "W96",
@@ -1915,7 +1915,7 @@
    {
     "rank": 143,
     "name": "H. Watanabe",
-    "count": 849,
+    "count": 850,
     "stations": [
      "Q06",
      "247"
@@ -2085,7 +2085,7 @@
    {
     "rank": 156,
     "name": "A. Aletti",
-    "count": 802,
+    "count": 806,
     "stations": [
      "M21",
      "204",
@@ -2099,7 +2099,7 @@
    {
     "rank": 157,
     "name": "J. E. Rogers",
-    "count": 801,
+    "count": 803,
     "stations": [
      "U52",
      "670",
@@ -2205,7 +2205,7 @@
    {
     "rank": 165,
     "name": "J. Camarasa",
-    "count": 738,
+    "count": 740,
     "stations": [
      "B49",
      "N56",
@@ -2335,6 +2335,19 @@
    },
    {
     "rank": 175,
+    "name": "F. Bellini",
+    "count": 661,
+    "stations": [
+     "M21",
+     "204"
+    ],
+    "prev": {
+     "month": 177,
+     "quarter": 206
+    }
+   },
+   {
+    "rank": 176,
     "name": "S. Greenstreet",
     "count": 660,
     "stations": [
@@ -2348,7 +2361,7 @@
     }
    },
    {
-    "rank": 176,
+    "rank": 177,
     "name": "J. Thiel",
     "count": 659,
     "stations": [
@@ -2358,19 +2371,6 @@
     "prev": {
      "month": 175,
      "quarter": 174
-    }
-   },
-   {
-    "rank": 177,
-    "name": "F. Bellini",
-    "count": 658,
-    "stations": [
-     "M21",
-     "204"
-    ],
-    "prev": {
-     "month": 177,
-     "quarter": 206
     }
    },
    {
@@ -2444,7 +2444,7 @@
    {
     "rank": 183,
     "name": "G. Attard",
-    "count": 635,
+    "count": 636,
     "stations": [
      "W94",
      "X10",
@@ -2547,6 +2547,20 @@
    },
    {
     "rank": 190,
+    "name": "B. Lutkenhoner",
+    "count": 615,
+    "stations": [
+     "G40",
+     "W88",
+     "Q62"
+    ],
+    "prev": {
+     "month": 192,
+     "quarter": 193
+    }
+   },
+   {
+    "rank": 190,
     "name": "C. Rinner",
     "count": 615,
     "stations": [
@@ -2560,7 +2574,7 @@
     }
    },
    {
-    "rank": 192,
+    "rank": 193,
     "name": "A. Asami",
     "count": 614,
     "stations": [
@@ -2571,20 +2585,6 @@
     "prev": {
      "month": 189,
      "quarter": 186
-    }
-   },
-   {
-    "rank": 192,
-    "name": "B. Lutkenhoner",
-    "count": 614,
-    "stations": [
-     "G40",
-     "W88",
-     "Q62"
-    ],
-    "prev": {
-     "month": 192,
-     "quarter": 193
     }
    },
    {
@@ -2603,7 +2603,7 @@
    {
     "rank": 195,
     "name": "G. Ventre",
-    "count": 600,
+    "count": 601,
     "stations": [
      "L06",
      "587"
@@ -2711,7 +2711,7 @@
    {
     "rank": 98,
     "name": "A. F. Tubbiolo",
-    "count": 1325,
+    "count": 1326,
     "stations": [
      "291",
      "691",
@@ -2766,7 +2766,7 @@
    {
     "rank": 102,
     "name": "M. Tombelli",
-    "count": 1268,
+    "count": 1270,
     "stations": [
      "K83",
      "104",
@@ -2780,7 +2780,7 @@
    {
     "rank": 103,
     "name": "L. Conversi",
-    "count": 1263,
+    "count": 1266,
     "stations": [
      "Z84",
      "J04",
@@ -2806,7 +2806,7 @@
    {
     "rank": 105,
     "name": "D. Cromer",
-    "count": 1240,
+    "count": 1246,
     "stations": [
      "734"
     ],
@@ -2817,15 +2817,16 @@
    },
    {
     "rank": 106,
-    "name": "M. T. Read",
-    "count": 1227,
+    "name": "H. Flewelling",
+    "count": 1228,
     "stations": [
-     "291",
-     "691"
+     "T08",
+     "T14",
+     "T05"
     ],
     "prev": {
      "month": 105,
-     "quarter": 103
+     "quarter": 106
     }
    }
   ],
@@ -2844,7 +2845,7 @@
  },
  "measurer": {
   "rank": 268,
-  "of": 3941,
+  "of": 3943,
   "count": 119,
   "percentile": 93.23,
   "stations": [
@@ -2854,7 +2855,7 @@
    {
     "rank": 1,
     "name": "S. M. Larson",
-    "count": 29917,
+    "count": 29946,
     "stations": [
      "G96",
      "I52",
@@ -2864,7 +2865,7 @@
    {
     "rank": 2,
     "name": "R. A. Kowalski",
-    "count": 29540,
+    "count": 29569,
     "stations": [
      "G96",
      "I52",
@@ -2874,7 +2875,7 @@
    {
     "rank": 3,
     "name": "A. D. Grauer",
-    "count": 29196,
+    "count": 29225,
     "stations": [
      "G96",
      "I52",
@@ -2884,7 +2885,7 @@
    {
     "rank": 4,
     "name": "A. R. Gibbs",
-    "count": 29159,
+    "count": 29188,
     "stations": [
      "G96",
      "I52",
@@ -2894,7 +2895,7 @@
    {
     "rank": 5,
     "name": "F. C. Shelly",
-    "count": 24535,
+    "count": 24564,
     "stations": [
      "I52",
      "G96",
@@ -2904,7 +2905,7 @@
    {
     "rank": 6,
     "name": "D. C. Fuls",
-    "count": 22323,
+    "count": 22352,
     "stations": [
      "I52",
      "G96",
@@ -2914,7 +2915,7 @@
    {
     "rank": 7,
     "name": "G. J. Leonard",
-    "count": 21744,
+    "count": 21773,
     "stations": [
      "I52",
      "G96",
@@ -2924,7 +2925,7 @@
    {
     "rank": 8,
     "name": "R. L. Seaman",
-    "count": 21740,
+    "count": 21769,
     "stations": [
      "I52",
      "G96",
@@ -2934,7 +2935,7 @@
    {
     "rank": 9,
     "name": "R. Wainscoat",
-    "count": 20943,
+    "count": 20950,
     "stations": [
      "F51",
      "F52",
@@ -2944,7 +2945,7 @@
    {
     "rank": 10,
     "name": "M. Huber",
-    "count": 20740,
+    "count": 20747,
     "stations": [
      "F51",
      "F52",
@@ -2954,7 +2955,7 @@
    {
     "rank": 11,
     "name": "R. Weryk",
-    "count": 20601,
+    "count": 20608,
     "stations": [
      "F51",
      "F52",
@@ -2974,7 +2975,7 @@
    {
     "rank": 13,
     "name": "H. Groeller",
-    "count": 18439,
+    "count": 18468,
     "stations": [
      "I52",
      "G96",
@@ -2984,7 +2985,7 @@
    {
     "rank": 14,
     "name": "E. Magnier",
-    "count": 18234,
+    "count": 18241,
     "stations": [
      "F51",
      "F52"
@@ -2993,7 +2994,7 @@
    {
     "rank": 15,
     "name": "K. Chambers",
-    "count": 18233,
+    "count": 18240,
     "stations": [
      "F51",
      "F52",
@@ -3003,7 +3004,7 @@
    {
     "rank": 16,
     "name": "D. Rankin",
-    "count": 17885,
+    "count": 17914,
     "stations": [
      "I52",
      "G96",
@@ -3013,7 +3014,7 @@
    {
     "rank": 17,
     "name": "Y. Ramanjooloo",
-    "count": 16637,
+    "count": 16644,
     "stations": [
      "F51",
      "F52",
@@ -3023,7 +3024,7 @@
    {
     "rank": 18,
     "name": "K. W. Wierzchos",
-    "count": 16314,
+    "count": 16343,
     "stations": [
      "I52",
      "G96",
@@ -3042,7 +3043,7 @@
    {
     "rank": 20,
     "name": "J. Fairlamb",
-    "count": 13983,
+    "count": 13990,
     "stations": [
      "F51",
      "F52",
@@ -3052,7 +3053,7 @@
    {
     "rank": 21,
     "name": "C.-C. Lin",
-    "count": 13423,
+    "count": 13430,
     "stations": [
      "F51",
      "F52"
@@ -3061,7 +3062,7 @@
    {
     "rank": 22,
     "name": "T. de Boer",
-    "count": 13117,
+    "count": 13124,
     "stations": [
      "F51",
      "F52"
@@ -3070,7 +3071,7 @@
    {
     "rank": 23,
     "name": "T. Linder",
-    "count": 11568,
+    "count": 11571,
     "stations": [
      "H21",
      "807",
@@ -3080,7 +3081,7 @@
    {
     "rank": 24,
     "name": "L. Denneau",
-    "count": 10914,
+    "count": 10921,
     "stations": [
      "F51",
      "T08",
@@ -3090,7 +3091,7 @@
    {
     "rank": 25,
     "name": "J. K. Hogan",
-    "count": 10612,
+    "count": 10641,
     "stations": [
      "I52",
      "G96",
@@ -3226,7 +3227,7 @@
    {
     "metric": "NEA follow-up",
     "rank": 3,
-    "of": 756,
+    "of": 757,
     "count": 6846
    },
    {
