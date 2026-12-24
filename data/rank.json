@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T12:32:47Z",
+ "generated": "2026-12-24T12:41:38Z",
  "source": "Jost Jahn's MPEC statistics (mpec.jostjahn.de) for the personal rank; MPEC Watch (sbnmpc.astro.umd.edu/mpecwatch) for observatory placings and stations",
  "name": "L. Poropat",
  "stations_scanned": 395,
@@ -203,7 +203,7 @@
     ],
     "prev": {
      "month": 14,
-     "quarter": 14
+     "quarter": 15
     }
    },
    {
@@ -216,7 +216,7 @@
     ],
     "prev": {
      "month": 15,
-     "quarter": 15
+     "quarter": 14
     }
    },
    {
@@ -416,7 +416,7 @@
     ],
     "prev": {
      "month": 30,
-     "quarter": 33
+     "quarter": 32
     }
    },
    {
@@ -468,7 +468,7 @@
     ],
     "prev": {
      "month": 34,
-     "quarter": 32
+     "quarter": 33
     }
    },
    {
@@ -482,7 +482,7 @@
     ],
     "prev": {
      "month": 35,
-     "quarter": 36
+     "quarter": 37
     }
    },
    {
@@ -494,7 +494,7 @@
     ],
     "prev": {
      "month": 36,
-     "quarter": 37
+     "quarter": 36
     }
    },
    {
@@ -690,7 +690,7 @@
     ],
     "prev": {
      "month": 52,
-     "quarter": 53
+     "quarter": 52
     }
    },
    {
@@ -728,7 +728,7 @@
     ],
     "prev": {
      "month": 54,
-     "quarter": 52
+     "quarter": 53
     }
    },
    {
@@ -754,7 +754,7 @@
     ],
     "prev": {
      "month": 57,
-     "quarter": 60
+     "quarter": 59
     }
    },
    {
@@ -810,7 +810,7 @@
     ],
     "prev": {
      "month": 60,
-     "quarter": 59
+     "quarter": 60
     }
    },
    {
@@ -849,7 +849,7 @@
     ],
     "prev": {
      "month": 63,
-     "quarter": 61
+     "quarter": 62
     }
    },
    {
@@ -863,7 +863,7 @@
     ],
     "prev": {
      "month": 64,
-     "quarter": 65
+     "quarter": 64
     }
    },
    {
@@ -875,7 +875,7 @@
     ],
     "prev": {
      "month": 65,
-     "quarter": 64
+     "quarter": 65
     }
    },
    {
@@ -940,7 +940,7 @@
     ],
     "prev": {
      "month": 70,
-     "quarter": 74
+     "quarter": 71
     }
    },
    {
@@ -968,7 +968,7 @@
     ],
     "prev": {
      "month": 77,
-     "quarter": 83
+     "quarter": 79
     }
    },
    {
@@ -982,7 +982,7 @@
     ],
     "prev": {
      "month": 74,
-     "quarter": 81
+     "quarter": 80
     }
    },
    {
@@ -994,7 +994,7 @@
     ],
     "prev": {
      "month": 72,
-     "quarter": 71
+     "quarter": 72
     }
    },
    {
@@ -1007,7 +1007,7 @@
     ],
     "prev": {
      "month": 75,
-     "quarter": 75
+     "quarter": 74
     }
    },
    {
@@ -1019,7 +1019,7 @@
     ],
     "prev": {
      "month": 73,
-     "quarter": 72
+     "quarter": 73
     }
    },
    {
@@ -1033,7 +1033,7 @@
     ],
     "prev": {
      "month": 76,
-     "quarter": 73
+     "quarter": 75
     }
    },
    {
@@ -1087,7 +1087,7 @@
     ],
     "prev": {
      "month": 81,
-     "quarter": 79
+     "quarter": 81
     }
    },
    {
@@ -1099,7 +1099,7 @@
     ],
     "prev": {
      "month": 84,
-     "quarter": 97
+     "quarter": 95
     }
    },
    {
@@ -1112,7 +1112,7 @@
     ],
     "prev": {
      "month": 82,
-     "quarter": 80
+     "quarter": 82
     }
    },
    {
@@ -1126,7 +1126,7 @@
     ],
     "prev": {
      "month": 83,
-     "quarter": 82
+     "quarter": 83
     }
    },
    {
@@ -1195,7 +1195,7 @@
     ],
     "prev": {
      "month": 91,
-     "quarter": 94
+     "quarter": 93
     }
    },
    {
@@ -1276,7 +1276,7 @@
     ],
     "prev": {
      "month": 95,
-     "quarter": 93
+     "quarter": 94
     }
    },
    {
@@ -1290,7 +1290,7 @@
     ],
     "prev": {
      "month": 96,
-     "quarter": 95
+     "quarter": 96
     }
    },
    {
@@ -1304,7 +1304,7 @@
     ],
     "prev": {
      "month": 97,
-     "quarter": 96
+     "quarter": 97
     }
    },
    {
@@ -1331,7 +1331,7 @@
     ],
     "prev": {
      "month": 100,
-     "quarter": 115
+     "quarter": 109
     }
    },
    {
@@ -1345,7 +1345,7 @@
     ],
     "prev": {
      "month": 99,
-     "quarter": 99
+     "quarter": 98
     }
    },
    {
@@ -1359,7 +1359,7 @@
     ],
     "prev": {
      "month": 104,
-     "quarter": 123
+     "quarter": 114
     }
    },
    {
@@ -1373,7 +1373,7 @@
     ],
     "prev": {
      "month": 103,
-     "quarter": 108
+     "quarter": 103
     }
    },
    {
@@ -1425,7 +1425,7 @@
     ],
     "prev": {
      "month": 112,
-     "quarter": 116
+     "quarter": 115
     }
    },
    {
@@ -1439,7 +1439,7 @@
     ],
     "prev": {
      "month": 105,
-     "quarter": 106
+     "quarter": 105
     }
    },
    {
@@ -1452,7 +1452,7 @@
     ],
     "prev": {
      "month": 105,
-     "quarter": 103
+     "quarter": 104
     }
    },
    {
@@ -1477,7 +1477,7 @@
     ],
     "prev": {
      "month": 113,
-     "quarter": 112
+     "quarter": 113
     }
    },
    {
@@ -1491,7 +1491,7 @@
     ],
     "prev": {
      "month": 109,
-     "quarter": 104
+     "quarter": 106
     }
    },
    {
@@ -1505,7 +1505,7 @@
     ],
     "prev": {
      "month": 110,
-     "quarter": 105
+     "quarter": 107
     }
    },
    {
@@ -1519,7 +1519,7 @@
     ],
     "prev": {
      "month": 111,
-     "quarter": 107
+     "quarter": 108
     }
    },
    {
@@ -1531,7 +1531,7 @@
     ],
     "prev": {
      "month": 114,
-     "quarter": 108
+     "quarter": 111
     }
    },
    {
@@ -1545,7 +1545,7 @@
     ],
     "prev": {
      "month": 116,
-     "quarter": 118
+     "quarter": 116
     }
    },
    {
@@ -1557,7 +1557,7 @@
     ],
     "prev": {
      "month": 115,
-     "quarter": 111
+     "quarter": 112
     }
    },
    {
@@ -1571,7 +1571,7 @@
     ],
     "prev": {
      "month": 117,
-     "quarter": 113
+     "quarter": 117
     }
    },
    {
@@ -1585,7 +1585,7 @@
     ],
     "prev": {
      "month": 118,
-     "quarter": 114
+     "quarter": 118
     }
    },
    {
@@ -1626,7 +1626,7 @@
     ],
     "prev": {
      "month": 120,
-     "quarter": 117
+     "quarter": 119
     }
    },
    {
@@ -1640,7 +1640,7 @@
     ],
     "prev": {
      "month": 122,
-     "quarter": 119
+     "quarter": 122
     }
    },
    {
@@ -1654,7 +1654,7 @@
     ],
     "prev": {
      "month": 123,
-     "quarter": 127
+     "quarter": 124
     }
    },
    {
@@ -1667,7 +1667,7 @@
     ],
     "prev": {
      "month": 127,
-     "quarter": 132
+     "quarter": 130
     }
    },
    {
@@ -1681,7 +1681,7 @@
     ],
     "prev": {
      "month": 124,
-     "quarter": 122
+     "quarter": 123
     }
    },
    {
@@ -1695,7 +1695,7 @@
     ],
     "prev": {
      "month": 126,
-     "quarter": 125
+     "quarter": 126
     }
    },
    {
@@ -1709,7 +1709,7 @@
     ],
     "prev": {
      "month": 125,
-     "quarter": 124
+     "quarter": 125
     }
    },
    {
@@ -1721,7 +1721,7 @@
     ],
     "prev": {
      "month": 128,
-     "quarter": 128
+     "quarter": 127
     }
    },
    {
@@ -1735,7 +1735,7 @@
     ],
     "prev": {
      "month": 134,
-     "quarter": 138
+     "quarter": 135
     }
    },
    {
@@ -1749,7 +1749,7 @@
     ],
     "prev": {
      "month": 129,
-     "quarter": 126
+     "quarter": 127
     }
    },
    {
@@ -1803,7 +1803,7 @@
     ],
     "prev": {
      "month": 132,
-     "quarter": 130
+     "quarter": 131
     }
    },
    {
@@ -1829,7 +1829,7 @@
     ],
     "prev": {
      "month": 136,
-     "quarter": 136
+     "quarter": 137
     }
    },
    {
@@ -1843,7 +1843,7 @@
     ],
     "prev": {
      "month": 137,
-     "quarter": 135
+     "quarter": 136
     }
    },
    {
@@ -1856,7 +1856,7 @@
     ],
     "prev": {
      "month": 138,
-     "quarter": 137
+     "quarter": 138
     }
    },
    {
@@ -1870,7 +1870,7 @@
     ],
     "prev": {
      "month": 139,
-     "quarter": 142
+     "quarter": 139
     }
    },
    {
@@ -1883,7 +1883,7 @@
     ],
     "prev": {
      "month": 140,
-     "quarter": 148
+     "quarter": 143
     }
    },
    {
@@ -1896,7 +1896,7 @@
     ],
     "prev": {
      "month": 141,
-     "quarter": 139
+     "quarter": 140
     }
    },
    {
@@ -1909,7 +1909,7 @@
     ],
     "prev": {
      "month": 149,
-     "quarter": 163
+     "quarter": 161
     }
    },
    {
@@ -1923,7 +1923,7 @@
     ],
     "prev": {
      "month": 142,
-     "quarter": 140
+     "quarter": 141
     }
    },
    {
@@ -1936,7 +1936,7 @@
     ],
     "prev": {
      "month": 143,
-     "quarter": 141
+     "quarter": 142
     }
    },
    {
@@ -1948,7 +1948,7 @@
     ],
     "prev": {
      "month": 144,
-     "quarter": 150
+     "quarter": 148
     }
    },
    {
@@ -1960,7 +1960,7 @@
     ],
     "prev": {
      "month": 145,
-     "quarter": 143
+     "quarter": 144
     }
    },
    {
@@ -1974,7 +1974,7 @@
     ],
     "prev": {
      "month": 145,
-     "quarter": 143
+     "quarter": 144
     }
    },
    {
@@ -1988,7 +1988,7 @@
     ],
     "prev": {
      "month": 145,
-     "quarter": 143
+     "quarter": 144
     }
    },
    {
@@ -2002,7 +2002,7 @@
     ],
     "prev": {
      "month": 145,
-     "quarter": 143
+     "quarter": 144
     }
    },
    {
@@ -2016,7 +2016,7 @@
     ],
     "prev": {
      "month": 150,
-     "quarter": 147
+     "quarter": 149
     }
    },
    {
@@ -2030,7 +2030,7 @@
     ],
     "prev": {
      "month": 152,
-     "quarter": 156
+     "quarter": 154
     }
    },
    {
@@ -2043,7 +2043,7 @@
     ],
     "prev": {
      "month": 151,
-     "quarter": 149
+     "quarter": 150
     }
    },
    {
@@ -2056,7 +2056,7 @@
     ],
     "prev": {
      "month": 153,
-     "quarter": 153
+     "quarter": 151
     }
    },
    {
@@ -2068,7 +2068,7 @@
     ],
     "prev": {
      "month": 154,
-     "quarter": 151
+     "quarter": 152
     }
    },
    {
@@ -2080,7 +2080,7 @@
     ],
     "prev": {
      "month": 154,
-     "quarter": 151
+     "quarter": 152
     }
    },
    {
@@ -2094,7 +2094,7 @@
     ],
     "prev": {
      "month": 158,
-     "quarter": 170
+     "quarter": 159
     }
    },
    {
@@ -2120,7 +2120,7 @@
     ],
     "prev": {
      "month": 157,
-     "quarter": 154
+     "quarter": 155
     }
    },
    {
@@ -2134,7 +2134,7 @@
     ],
     "prev": {
      "month": 159,
-     "quarter": 155
+     "quarter": 157
     }
    },
    {
@@ -2147,7 +2147,7 @@
     ],
     "prev": {
      "month": 160,
-     "quarter": 159
+     "quarter": 158
     }
    },
    {
@@ -2160,7 +2160,7 @@
     ],
     "prev": {
      "month": 161,
-     "quarter": 158
+     "quarter": 160
     }
    },
    {
@@ -2174,7 +2174,7 @@
     ],
     "prev": {
      "month": 164,
-     "quarter": 166
+     "quarter": 165
     }
    },
    {
@@ -2187,7 +2187,7 @@
     ],
     "prev": {
      "month": 162,
-     "quarter": 160
+     "quarter": 162
     }
    },
    {
@@ -2200,7 +2200,7 @@
     ],
     "prev": {
      "month": 163,
-     "quarter": 161
+     "quarter": 163
     }
    },
    {
@@ -2214,7 +2214,7 @@
     ],
     "prev": {
      "month": 165,
-     "quarter": 162
+     "quarter": 164
     }
    },
    {
@@ -2226,7 +2226,7 @@
     ],
     "prev": {
      "month": 166,
-     "quarter": 164
+     "quarter": 166
     }
    },
    {
@@ -2239,7 +2239,7 @@
     ],
     "prev": {
      "month": 168,
-     "quarter": 168
+     "quarter": 169
     }
    },
    {
@@ -2253,7 +2253,7 @@
     ],
     "prev": {
      "month": 167,
-     "quarter": 165
+     "quarter": 167
     }
    },
    {
@@ -2265,7 +2265,7 @@
     ],
     "prev": {
      "month": 169,
-     "quarter": 167
+     "quarter": 168
     }
    },
    {
@@ -2277,7 +2277,7 @@
     ],
     "prev": {
      "month": 170,
-     "quarter": 169
+     "quarter": 170
     }
    },
    {
@@ -2305,7 +2305,7 @@
     ],
     "prev": {
      "month": 172,
-     "quarter": 173
+     "quarter": 172
     }
    },
    {
@@ -2344,7 +2344,7 @@
     ],
     "prev": {
      "month": 177,
-     "quarter": 206
+     "quarter": 186
     }
    },
    {
@@ -2399,7 +2399,7 @@
     ],
     "prev": {
      "month": 179,
-     "quarter": 182
+     "quarter": 180
     }
    },
    {
@@ -2453,7 +2453,7 @@
     ],
     "prev": {
      "month": 187,
-     "quarter": 200
+     "quarter": 191
     }
    },
    {
@@ -2465,7 +2465,7 @@
     ],
     "prev": {
      "month": 183,
-     "quarter": 180
+     "quarter": 181
     }
    },
    {
@@ -2477,7 +2477,7 @@
     ],
     "prev": {
      "month": 184,
-     "quarter": 180
+     "quarter": 181
     }
    },
    {
@@ -2491,7 +2491,7 @@
     ],
     "prev": {
      "month": 185,
-     "quarter": 182
+     "quarter": 183
     }
    },
    {
@@ -2533,7 +2533,7 @@
     ],
     "prev": {
      "month": 192,
-     "quarter": 193
+     "quarter": 192
     }
    },
    {
@@ -2545,7 +2545,7 @@
     ],
     "prev": {
      "month": 191,
-     "quarter": 198
+     "quarter": 194
     }
    },
    {
@@ -2585,7 +2585,7 @@
     ],
     "prev": {
      "month": 189,
-     "quarter": 186
+     "quarter": 188
     }
    },
    {
@@ -2598,7 +2598,7 @@
     ],
     "prev": {
      "month": 194,
-     "quarter": 188
+     "quarter": 190
     }
    },
    {
@@ -2611,7 +2611,7 @@
     ],
     "prev": {
      "month": 195,
-     "quarter": 192
+     "quarter": 194
     }
    },
    {
@@ -2625,7 +2625,7 @@
     ],
     "prev": {
      "month": 196,
-     "quarter": 201
+     "quarter": 199
     }
    },
    {
@@ -2637,7 +2637,7 @@
     ],
     "prev": {
      "month": 203,
-     "quarter": 211
+     "quarter": 203
     }
    },
    {
@@ -2650,7 +2650,7 @@
     ],
     "prev": {
      "month": 197,
-     "quarter": 190
+     "quarter": 196
     }
    },
    {
@@ -2664,7 +2664,7 @@
     ],
     "prev": {
      "month": 198,
-     "quarter": 191
+     "quarter": 197
     }
    },
    {
@@ -2676,7 +2676,7 @@
     ],
     "prev": {
      "month": 199,
-     "quarter": 195
+     "quarter": 198
     }
    }
   ],
@@ -2692,7 +2692,7 @@
     ],
     "prev": {
      "month": 96,
-     "quarter": 95
+     "quarter": 96
     }
    },
    {
@@ -2706,7 +2706,7 @@
     ],
     "prev": {
      "month": 97,
-     "quarter": 96
+     "quarter": 97
     }
    },
    {
@@ -2733,7 +2733,7 @@
     ],
     "prev": {
      "month": 100,
-     "quarter": 115
+     "quarter": 109
     }
    },
    {
@@ -2747,7 +2747,7 @@
     ],
     "prev": {
      "month": 99,
-     "quarter": 99
+     "quarter": 98
     }
    },
    {
@@ -2761,7 +2761,7 @@
     ],
     "prev": {
      "month": 104,
-     "quarter": 123
+     "quarter": 114
     }
    },
    {
@@ -2775,7 +2775,7 @@
     ],
     "prev": {
      "month": 103,
-     "quarter": 108
+     "quarter": 103
     }
    },
    {
@@ -2827,7 +2827,7 @@
     ],
     "prev": {
      "month": 112,
-     "quarter": 116
+     "quarter": 115
     }
    }
   ],
@@ -2839,7 +2839,7 @@
    },
    {
     "period": "quarter",
-    "date": "2026-07-26",
+    "date": "2026-09-24",
     "reconstructed": true
    }
   ]
@@ -3261,7 +3261,7 @@
     "category": "Top MPEC-ed Follow-up Observatories",
     "window": "Last 1 year",
     "rank": 5,
-    "count": 570
+    "count": 569
    },
    {
     "category": "Top MPEC-ed Follow-up Observatories",
