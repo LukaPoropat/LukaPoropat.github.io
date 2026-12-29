@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T14:35:50Z",
+ "generated": "2026-12-29T13:48:55Z",
  "source": "Jost Jahn's MPEC statistics (mpec.jostjahn.de) for the personal rank; MPEC Watch (sbnmpc.astro.umd.edu/mpecwatch) for observatory placings and stations",
  "name": "L. Poropat",
  "stations_scanned": 395,
@@ -3211,13 +3211,13 @@
     "metric": "MPECs",
     "rank": 10,
     "of": 1942,
-    "count": 8127
+    "count": 8132
    },
    {
     "metric": "Follow-up",
     "rank": 3,
     "of": 1003,
-    "count": 7548
+    "count": 7553
    },
    {
     "metric": "First follow-up",
@@ -3229,7 +3229,7 @@
     "metric": "NEA follow-up",
     "rank": 3,
     "of": 757,
-    "count": 6847
+    "count": 6852
    },
    {
     "metric": "PHA follow-up",
@@ -3249,13 +3249,13 @@
     "category": "Top MPEC Contributors",
     "window": "Last 5 years",
     "rank": 7,
-    "count": 3679
+    "count": 3684
    },
    {
     "category": "Top MPEC Contributors",
     "window": "All time",
     "rank": 10,
-    "count": 8127
+    "count": 8132
    },
    {
     "category": "Top MPEC-ed Follow-up Observatories",
@@ -3267,13 +3267,13 @@
     "category": "Top MPEC-ed Follow-up Observatories",
     "window": "Last 5 years",
     "rank": 3,
-    "count": 3474
+    "count": 3479
    },
    {
     "category": "Top MPEC-ed Follow-up Observatories",
     "window": "All time",
     "rank": 3,
-    "count": 7548
+    "count": 7553
    },
    {
     "category": "Top MPEC-ed First Follow-up Observatories",
